@@ -5,7 +5,7 @@
 [![Status](https://img.shields.io/badge/status-stable-brightgreen.svg)]()
 
 > **Update Terbaru (v1.4.0)**: Penambahan **Jadwal Harian**, optimasi **Pagination (max 10 item)**, **GZip Compression**, dan **Tool Edit Data Anime by ID** untuk mempermudah *maintenance*.
-> NOTE: Sekarang API dalam Kondisi Hiatus dan akan di kemas dari 0 lagi semua data akses akan kami hapus 
+
 
 ---
 
@@ -116,6 +116,11 @@ Lihat [`MD/LICENSE.md`](MD/LICENSE.md) untuk detail.
 - **Organisasi**: Anicorporation.img
 - **Developer**: [Anikuze Ryuuzen](https://github.com/ryuuzen-7s)
 - **Founder**: Lio Syberion
+
+---
+
+## 🛠 Catatan Penting
+API ini sudah dalam perkembangan dan dalam mode hiatus
 
 ---
 **©2026 Anicorporation.img — All Rights Reserved**
