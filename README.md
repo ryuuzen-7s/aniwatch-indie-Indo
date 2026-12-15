@@ -116,7 +116,8 @@ Lihat [`MD/LICENSE.md`](MD/LICENSE.md) untuk detail.
 - **Organisasi**: Anicorporation.img
 - **Developer**: [Anikuze Ryuuzen](https://github.com/ryuuzen-7s)
 - **Founder**: Lio Syberion
-
+---
+> NOTE: Sekarang API dalam Kondisi Hiatus dan akan di kemas dari 0 lagi semua data akses akan kami hapus 
 ---
 ## 🛠 Catatan
 
